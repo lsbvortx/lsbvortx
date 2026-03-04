@@ -1,7 +1,6 @@
 ### Hi there 👋
 
 <center>
-
   <table>
     <tr>
       <td colspan="2">
@@ -25,5 +24,4 @@
       </td>
     </tr>
   </table>
-
 </center>
